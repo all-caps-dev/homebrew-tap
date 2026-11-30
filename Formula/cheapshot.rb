@@ -1,10 +1,11 @@
 class Cheapshot < Formula
   desc "On-device screenshot, video, and PDF OCR with redaction, for AI agents"
   homepage "https://github.com/all-caps-dev/cheapshot"
-  url "https://github.com/all-caps-dev/cheapshot/releases/download/v0.6.5/cheapshot-v0.6.5-macos.zip"
-  sha256 "f5328037768351a3d56d119b8d2283a7f0433337b1a5c0084cca13521896c2e7"
+  url "https://github.com/all-caps-dev/cheapshot/releases/download/v0.6.6/cheapshot-v0.6.6-macos.zip"
+  sha256 "08eaeece12b9facd8cf436f48f4b2e35ac76d92af9c9058278637489f6c13b78"
   license "MIT"
 
+  depends_on "jq"
   depends_on macos: :ventura
 
   def install
